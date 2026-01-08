@@ -1,0 +1,3 @@
+sales_turnower=input("what is your sale turnover")
+charges=input("what are your charges")
+margine=sales_turnover-charges
